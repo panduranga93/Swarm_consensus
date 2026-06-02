@@ -1,0 +1,13 @@
+# ROS 2 build directories
+build/
+install/
+log/
+
+# Python caching
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data cache
+cache/
+*.log
